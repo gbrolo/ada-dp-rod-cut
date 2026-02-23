@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #020617;
+  color: #f1f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.code-keyword { color: #569cd6; }
+.code-string { color: #ce9178; }
+.code-number { color: #b5cea8; }
+.code-comment { color: #6a9955; font-style: italic; }
+.code-function { color: #dcdcaa; }
+.code-type { color: #4ec9b0; }
+.code-plain { color: #d4d4d4; }
+
+.pseudocode-line {
+  display: block;
+  padding: 2px 16px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+  white-space: pre;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.pseudocode-line.active {
+  background-color: rgba(250, 204, 21, 0.2);
+  color: #fde68a;
+}
+
+.array-cell {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.array-cell.changed {
+  background-color: rgba(250, 204, 21, 0.3);
+  border-color: #facc15;
+}
+
+.array-cell.highlighted {
+  background-color: rgba(99, 102, 241, 0.3);
+  border-color: #6366f1;
+}
+
+.sidebar-link {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.15s, background-color 0.15s;
+  cursor: pointer;
+}
+
+.sidebar-link:hover {
+  color: #f1f5f9;
+  background-color: rgba(99, 102, 241, 0.1);
+}
+
+.sidebar-link.active {
+  color: #818cf8;
+  background-color: rgba(99, 102, 241, 0.15);
+}
